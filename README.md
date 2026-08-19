@@ -149,7 +149,7 @@ npm run dev
 
 **Kashif Hafeez**
 
-- ✉️ [kashifkhan117401@gmail.com](mailto:kashifkhan117401@gmail.com)
+- ✉️ [kashif.hafeez.dev@gmail.com](mailto:kashif.hafeez.dev@gmail.com)
 - 🌍 [Portfolio](https://kashifhafeez-portfolio1.vercel.app/)
 - 🔗 [LinkedIn](https://linkedin.com/in/kashif-hafeez-545794330)
 - 📸 [Instagram](https://www.instagram.com/i_kashiif?igsh=MTUwaTEzNTFocWs2eQ==)
