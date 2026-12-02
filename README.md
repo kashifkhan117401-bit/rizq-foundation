@@ -155,4 +155,4 @@ npm run dev
 - 📸 [Instagram](https://www.instagram.com/i_kashiif?igsh=MTUwaTEzNTFocWs2eQ==)
 - 👍 [Facebook](https://www.facebook.com/share/1AZ6rpfhxb/)
 
-## 2026 Rizq. All rights reserved
+## 2025 Rizq. All rights reserved
