@@ -1,6 +1,6 @@
 # Rizq Foundation
 
-> A beautiful full-stack charity platform built for Pakistan — with donation campaigns, admin verification, and secure payment support.
+> A beautiful full-stack charity platform built for Pakistan — with donation campaigns, admin verification, and secure payment @Ubl bank support.
 
 
 
